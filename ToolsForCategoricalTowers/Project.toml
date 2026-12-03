@@ -5,7 +5,7 @@ authors = [
 ]
 
 # Transpiled from GAP's ToolsForCategoricalTowers v2026.12-01
-version = "0.1.14"
+version = "0.1.15"
 
 # Current dependencies of GAP's ToolsForCategoricalTowers v2026.12-01
 # NeededOtherPackages:
@@ -30,7 +30,7 @@ julia = "1.11, 1.12"
 CAP = "~0.8.17"
 MonoidalCategories = "~0.2.15, 0.3"
 CartesianCategories = "~0.3.15, 0.4"
-FinSetsForCAP = "0.2, 0.3"
+FinSetsForCAP = "~0.3.15"
 FreydCategoriesForCAP = "~0.1.11, 0.2"
 
 [extras]

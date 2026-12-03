@@ -39,7 +39,7 @@ julia> beta = CartesianBraiding( a, b )
 |6| → |6|
 
 julia> Display( beta )
-[ 0,..., 5 ] ⱶ[ 0, 3, 1, 4, 2, 5 ]→ [ 0,..., 5 ]
+{ 0,..., 5 } ⱶ[ 0, 3, 1, 4, 2, 5 ]→ { 0,..., 5 }
 
 julia> id_a = IdentityMorphism( a )
 |2| → |2|
