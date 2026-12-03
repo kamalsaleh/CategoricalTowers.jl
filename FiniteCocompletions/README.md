@@ -11,6 +11,11 @@
 
 This is the Julia version of the [CAP-based][CAP_based] package [FiniteCocompletions][FiniteCocompletions].
 
+Loading FiniteCocompletions also re-exports the exported names of its direct
+dependencies, except module names and names excluded by CAP's GAP emulation.
+This includes names re-exported by those dependencies.
+As with other Julia exports, name conflicts may require qualified access.
+
 ## Release status
 
 | Package | Release status |
