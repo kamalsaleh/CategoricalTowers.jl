@@ -1,5 +1,16 @@
 using Test, Documenter, ModulePresentationsForCAP, QuotientCategories
 
+@testset "Dependency exports" begin
+    for dep in (QuotientCategories.MatricesForHomalg, QuotientCategories.CAP, QuotientCategories.MonoidalCategories, QuotientCategories.CartesianCategories, QuotientCategories.ToolsForCategoricalTowers, QuotientCategories.LinearAlgebraForCAP)
+        for name in names(dep; all=true, imported=true)
+            if Base.isexported(dep, name) && name ∉ QuotientCategories.ExcludedNames &&
+               (!isdefined(dep, name) || !(getfield(dep, name) isa Module))
+                @test Base.isexported(QuotientCategories, name)
+            end
+        end
+    end
+end
+
 # doctest only the (comma-separated) docs/src files named in DOCTEST_FILES,
 # or all .md files in docs/src if unset, so CI can split doctests across several jobs
 # To test a subset locally, run: DOCTEST_FILES=file_1.md,file_2.md make test
