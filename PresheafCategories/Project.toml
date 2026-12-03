@@ -6,7 +6,7 @@ authors = [
 ]
 
 # Transpiled from GAP's PresheafCategories v2026.12-01
-version = "0.1.8"
+version = "0.1.9"
 
 # Current dependencies of GAP's PresheafCategories v2026.12-01
 # NeededOtherPackages:

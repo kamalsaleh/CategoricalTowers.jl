@@ -7,6 +7,17 @@ unsafe_store!(Base.cglobal(:jl_options, Base.JLOptions), new_opts)
 
 using Test, Documenter, MatricesForHomalg, AdditiveClosuresForCAP, FreydCategoriesForCAP, SubcategoriesForCAP
 
+@testset "Dependency exports" begin
+    for dep in (SubcategoriesForCAP.CAP, SubcategoriesForCAP.ToolsForCategoricalTowers, SubcategoriesForCAP.LocalesForCAP)
+        for name in names(dep; all=true, imported=true)
+            if Base.isexported(dep, name) && name ∉ SubcategoriesForCAP.ExcludedNames &&
+               (!isdefined(dep, name) || !(getfield(dep, name) isa Module))
+                @test Base.isexported(SubcategoriesForCAP, name)
+            end
+        end
+    end
+end
+
 # doctest only the (comma-separated) docs/src files named in DOCTEST_FILES,
 # or all .md files in docs/src if unset, so CI can split doctests across several jobs
 # To test a subset locally, run: DOCTEST_FILES=file_1.md,file_2.md make test

@@ -6,7 +6,7 @@ authors = [
 ]
 
 # Transpiled from GAP's FpCategories v2026.12-01
-version = "0.1.17"
+version = "0.1.18"
 
 # Current dependencies of GAP's FpCategories v2026.12-01
 # NeededOtherPackages:

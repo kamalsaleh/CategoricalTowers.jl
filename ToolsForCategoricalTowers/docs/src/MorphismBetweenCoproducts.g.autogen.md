@@ -39,7 +39,7 @@ julia> beta = CocartesianBraiding( a, b )
 |5| → |5|
 
 julia> Display( beta )
-[ 0,..., 4 ] ⱶ[ 3, 4, 0, 1, 2 ]→ [ 0,..., 4 ]
+{ 0,..., 4 } ⱶ[ 3, 4, 0, 1, 2 ]→ { 0,..., 4 }
 
 julia> id_a = IdentityMorphism( a )
 |2| → |2|
