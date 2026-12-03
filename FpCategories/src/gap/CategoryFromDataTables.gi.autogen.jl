@@ -901,8 +901,8 @@ end );
     end;
     
     return @Concatenation(
-                   "[", LaTeXOutput( Source( mor ) ), "]",
-                   "-\\left[[", s, "]\\right]\\rightarrow",
-                   "[", LaTeXOutput( Target( mor ) ), "]" );
+                   "{", LaTeXOutput( Source( mor ) ), "}",
+                   "-\\left[{", s, "}\\right]\\rightarrow",
+                   "{", LaTeXOutput( Target( mor ) ), "}" );
     
 end );
