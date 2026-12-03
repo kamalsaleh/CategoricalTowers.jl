@@ -6,7 +6,7 @@ authors = [
 ]
 
 # Transpiled from GAP's FpLinearCategories v2026.12-01
-version = "0.2.7"
+version = "0.2.8"
 
 # Current dependencies of GAP's FpLinearCategories v2026.12-01
 # NeededOtherPackages:
