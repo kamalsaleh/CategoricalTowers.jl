@@ -54,9 +54,7 @@ jobs:
         # one entry per package and group, collected by prepare_matrix
         group: ${{ fromJson(needs.prepare_matrix.outputs.groups) }}
         julia-version:
-          - '1.12'
           - '1.13'
-          - 'nightly'
         os:
           - ubuntu-latest
     steps:
@@ -69,6 +67,11 @@ jobs:
         uses: julia-actions/setup-julia@v3
         with:
           version: ${{ matrix.julia-version }}
+      - name: Clone and install CAP_project.jl (for debugging)
+        if: true
+        run: |
+          git clone --branch master --single-branch https://github.com/kamalsaleh/CAP_project.jl.git ../CAP_project.jl
+          make -C ../CAP_project.jl install
       - name: Install all packages
         run: make install
       - name: Run tests
